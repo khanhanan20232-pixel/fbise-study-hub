@@ -17,7 +17,7 @@ export default function AuthShell({
 }) {
   return (
     <div className="min-h-[90vh] flex items-center justify-center py-10 px-4 sm:px-6 bg-cream-100 dark:bg-slate-950 transition-colors">
-      <div className="w-full max-w-4xl grid lg:grid-cols-[42%_58%] overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl">
+      <div className="w-full max-w-4xl grid grid-cols-1 lg:grid-cols-[42%_58%] overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl">
         {/* Photo panel — sirf bari (lg) screen par */}
         <div className="relative hidden lg:block">
           <img src={image} alt="" className="absolute inset-0 w-full h-full object-cover" />
