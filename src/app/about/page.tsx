@@ -83,7 +83,7 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
-        {/* HAT Team Feature Tribute Card */}
+        {/* Team HAT Feature Tribute Card */}
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white p-8 sm:p-12 shadow-2xl border-2 border-accent-400/50 text-center space-y-4">
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-accent-400 text-navy-950 font-black text-xs uppercase tracking-wider shadow-md">
             <Award className="w-4 h-4" />
@@ -91,14 +91,14 @@ export default function AboutPage() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl font-black text-white">
-            Developed by HAT Team
+            Developed by Team HAT
           </h2>
           <p className="text-sm sm:text-base font-bold text-amber-300">
             FG Science Degree College for Men, Wah Cantt
           </p>
 
           <p className="text-xs sm:text-sm text-emerald-100/90 max-w-xl mx-auto leading-relaxed">
-            FBISE Study Hub was architected and built by <strong>HAT Team</strong> of
+            FBISE Study Hub was architected and built by <strong>Team HAT</strong> of
             <strong> FG Science Degree College for Men, Wah Cantt</strong>, as an educational
             innovation project dedicated to improving academic outcomes, conceptual learning,
             and digital access for Pakistani secondary and intermediate students.
