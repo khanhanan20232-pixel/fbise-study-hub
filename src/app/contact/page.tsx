@@ -208,7 +208,7 @@ export default function ContactPage() {
               <span className="font-bold block text-amber-800 dark:text-amber-400">
                 Engineering & Platform Credits:
               </span>
-              <p>Developed with excellence by <strong>Team Khan Hanan</strong> for the students of Pakistan.</p>
+              <p>Developed with excellence by <strong>Team HAT</strong> for the students of Pakistan.</p>
             </div>
           </div>
         </div>
