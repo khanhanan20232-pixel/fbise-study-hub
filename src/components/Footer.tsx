@@ -139,7 +139,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Banner with MANDATORY Credit: "Developed by Team Khan Hanan" */}
+        {/* Bottom Banner with MANDATORY Credit: "Developed by Team HAT" */}
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between text-xs text-slate-400 space-y-4 md:space-y-0">
           <div>
             © {new Date().getFullYear()} FBISE Study Hub. All rights reserved.
@@ -150,7 +150,7 @@ export default function Footer() {
             <span>Crafted with pride for Pakistani students</span>
             <span className="text-slate-600">•</span>
             <span className="font-bold text-accent-400 tracking-wide text-sm">
-              Developed by Team Khan Hanan
+              Developed by Team HAT
             </span>
           </div>
 
