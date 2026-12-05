@@ -25,9 +25,9 @@ export const metadata: Metadata = {
     'HSSC',
     'SSC',
     'AI Paper Checking',
-    'Team Khan Hanan',
+    'Team HAT',
   ],
-  authors: [{ name: 'Team Khan Hanan' }],
+  authors: [{ name: 'Team HAT' }],
   icons: {
     icon: '/logo-icon.png',
     apple: '/logo-icon.png',
