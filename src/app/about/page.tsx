@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { GraduationCap, Award, BookOpen, Sparkles, Heart, Shield, CheckCircle2, ArrowRight, Target } from 'lucide-react';
+import { GraduationCap, Award, BookOpen, Sparkles, Heart, Shield, CheckCircle2, ArrowRight, Target, Crown, Users } from 'lucide-react';
 
 export default function AboutPage() {
   return (
@@ -83,8 +83,7 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
-
-        {/* Team Khan Hanan Feature Tribute Card */}
+        {/* HAT Team Feature Tribute Card */}
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white p-8 sm:p-12 shadow-2xl border-2 border-accent-400/50 text-center space-y-4">
           <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-accent-400 text-navy-950 font-black text-xs uppercase tracking-wider shadow-md">
             <Award className="w-4 h-4" />
@@ -92,18 +91,67 @@ export default function AboutPage() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl font-black text-white">
-            Developed by Team Hanan Khan
+            Developed by HAT Team
           </h2>
           <p className="text-sm sm:text-base font-bold text-amber-300">
             FG Science Degree College for Men, Wah Cantt
           </p>
 
           <p className="text-xs sm:text-sm text-emerald-100/90 max-w-xl mx-auto leading-relaxed">
-            FBISE Study Hub was architected and built by <strong>Team Hanan Khan</strong> of
+            FBISE Study Hub was architected and built by <strong>HAT Team</strong> of
             <strong> FG Science Degree College for Men, Wah Cantt</strong>, as an educational
             innovation project dedicated to improving academic outcomes, conceptual learning,
             and digital access for Pakistani secondary and intermediate students.
           </p>
+
+          {/* Team Leader */}
+          <div className="pt-4 flex flex-col items-center space-y-2">
+            <div className="relative">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 flex items-center justify-center text-3xl font-black text-navy-950 shadow-xl ring-4 ring-amber-300/40">
+                MS
+              </div>
+              <span className="absolute -top-2 -right-2 inline-flex w-8 h-8 rounded-full bg-amber-400 items-center justify-center shadow-md ring-2 ring-navy-900">
+                <Crown className="w-4 h-4 text-navy-950" />
+              </span>
+            </div>
+            <p className="text-lg font-black text-white">Mam Shahida</p>
+            <span className="inline-flex items-center px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 text-[11px] font-bold uppercase tracking-wider border border-amber-400/30">
+              Team Leader
+            </span>
+          </div>
+
+          {/* Second Leader & Coordinators */}
+          <div className="pt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
+            <div className="rounded-2xl bg-white/5 border border-white/10 px-4 py-5 flex flex-col items-center space-y-2 backdrop-blur-sm">
+              <div className="w-16 h-16 rounded-full bg-gradient-to-br from-lime-300 via-emerald-400 to-emerald-600 flex items-center justify-center text-lg font-black text-navy-950 shadow-lg ring-4 ring-emerald-300/30">
+                AHK
+              </div>
+              <p className="text-sm font-extrabold text-white leading-tight">Abdul Hanan Khan</p>
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-400/15 text-emerald-300 text-[10px] font-bold uppercase tracking-wider border border-emerald-400/30">
+                Second Leader
+              </span>
+            </div>
+            <div className="rounded-2xl bg-white/5 border border-white/10 px-4 py-5 flex flex-col items-center space-y-2 backdrop-blur-sm">
+              <div className="w-16 h-16 rounded-full bg-gradient-to-br from-sky-300 via-sky-400 to-blue-600 flex items-center justify-center text-lg font-black text-white shadow-lg ring-4 ring-sky-300/30">
+                AH
+              </div>
+              <p className="text-sm font-extrabold text-white leading-tight">Ahmed Hassan</p>
+              <span className="inline-flex items-center space-x-1 px-2.5 py-0.5 rounded-full bg-sky-400/15 text-sky-300 text-[10px] font-bold uppercase tracking-wider border border-sky-400/30">
+                <Users className="w-3 h-3" />
+                <span>Coordinator</span>
+              </span>
+            </div>
+            <div className="rounded-2xl bg-white/5 border border-white/10 px-4 py-5 flex flex-col items-center space-y-2 backdrop-blur-sm">
+              <div className="w-16 h-16 rounded-full bg-gradient-to-br from-fuchsia-300 via-purple-400 to-purple-600 flex items-center justify-center text-lg font-black text-white shadow-lg ring-4 ring-purple-300/30">
+                TAS
+              </div>
+              <p className="text-sm font-extrabold text-white leading-tight">Taimoor Ali Shah</p>
+              <span className="inline-flex items-center space-x-1 px-2.5 py-0.5 rounded-full bg-purple-400/15 text-purple-300 text-[10px] font-bold uppercase tracking-wider border border-purple-400/30">
+                <Users className="w-3 h-3" />
+                <span>Coordinator</span>
+              </span>
+            </div>
+          </div>
 
           <div className="pt-4 flex items-center justify-center space-x-2 text-xs text-amber-300 font-semibold">
             <Heart className="w-4 h-4 text-red-400 fill-red-400" />
