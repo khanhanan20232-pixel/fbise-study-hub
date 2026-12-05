@@ -114,9 +114,9 @@ export default function HomePage() {
           className="lime-stripes absolute -top-10 right-0 w-72 sm:w-96 h-44 rotate-6 opacity-70 pointer-events-none"
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24 relative">
-          <div className="grid lg:grid-cols-2 gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
             {/* Left copy */}
-            <div className="animate-fade-up">
+            <div className="animate-fade-up min-w-0">
               <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-white border border-cream-300 shadow-sm text-xs font-bold tracking-wide text-navy-900">
                 Federal Board, Islamabad · SSC &amp; HSSC
               </span>
@@ -176,7 +176,7 @@ export default function HomePage() {
             </div>
 
             {/* Right — three stacked overlapping cards */}
-            <div className="relative max-w-md w-full mx-auto lg:ml-auto animate-float">
+            <div className="relative max-w-md w-full mx-auto lg:ml-auto animate-float min-w-0">
               {/* Card 1 — lime Today's quiz */}
               <div className="relative z-10 bg-accent-400 rounded-[1.75rem] shadow-xl shadow-accent-600/20 p-6 -rotate-1">
                 <div className="flex items-center justify-between">
@@ -201,7 +201,7 @@ export default function HomePage() {
                     <Flame className="w-3.5 h-3.5 text-orange-500" /> Streak 12 days
                   </span>
                 </div>
-                                <div className="flex gap-2.5 mt-6">
+                                <div className="flex flex-wrap gap-2.5 mt-6">
                   <Link
                     href="/quizzes"
                     className="px-4 py-2 rounded-full bg-white text-navy-900 text-sm font-bold hover:bg-cream-100 transition-colors"
@@ -353,7 +353,7 @@ export default function HomePage() {
       {/* ============ HOW IT WORKS + SELECT YOUR CLASS ============ */}
       <section id="how-it-works" className="bg-cream-100 py-20 lg:py-24 scroll-mt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
             <div>
               <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-accent-600">
                 How it works
@@ -554,7 +554,7 @@ export default function HomePage() {
           </Link>
 
           <p className="text-sm text-slate-500 text-center md:text-left">
-            © 2026 · Developed by Team Khan Hanan
+            © 2026 · Developed by Team HAT
           </p>
 
           <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 md:ml-auto text-sm font-semibold">
