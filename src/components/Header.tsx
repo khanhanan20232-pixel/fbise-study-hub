@@ -364,8 +364,8 @@ export default function Header() {
                 <img src="/logo-symbol.png" alt="FBISE Study Hub logo" className="w-full h-full object-contain" />
               </span>
               <span className="leading-tight min-w-0">
-                <span className="block font-display font-bold text-base sm:text-lg text-navy-900 dark:text-white truncate">
-                  FBISE Study Hub
+                <span className="block font-display font-bold text-base sm:text-lg text-navy-900 dark:text-white whitespace-nowrap">
+                  FBISE<span className="hidden min-[420px]:inline"> Study Hub</span>
                 </span>
                 <span className="hidden sm:block text-[10px] font-semibold tracking-wide text-slate-500 dark:text-slate-400">
                   SSC &amp; HSSC Preparation
@@ -459,8 +459,8 @@ export default function Header() {
                   <img src="/logo-symbol.png" alt="FBISE Study Hub logo" className="w-full h-full object-contain" />
                 </span>
                 <span className="min-w-0 leading-tight">
-                  <span className="block font-display font-bold text-base sm:text-lg tracking-tight truncate text-navy-900 dark:text-white">
-                    FBISE <span className="text-accent-600 dark:text-accent-400">Study Hub</span>
+                  <span className="block font-display font-bold text-base sm:text-lg tracking-tight whitespace-nowrap text-navy-900 dark:text-white">
+                    FBISE <span className="hidden min-[420px]:inline text-accent-600 dark:text-accent-400">Study Hub</span>
                   </span>
                   <span className="hidden sm:block text-[10px] uppercase tracking-wider font-semibold text-slate-500 dark:text-slate-400">
                     SSC &amp; HSSC Preparation Portal
