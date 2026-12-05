@@ -333,7 +333,7 @@ export default function Header() {
               </div>
             )}
             <p className="pt-2.5 mt-1 border-t border-slate-900/5 dark:border-white/10 text-center text-[10px] text-slate-400">
-              Developed by <span className="font-bold text-fbise-700 dark:text-fbise-400">Team Khan Hanan</span>
+              Developed by <span className="font-bold text-fbise-700 dark:text-fbise-400">Team HAT</span>
             </p>
           </div>
         </div>
