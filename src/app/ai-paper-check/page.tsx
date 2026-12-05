@@ -588,7 +588,7 @@ s = 1 * 100 = 100 meters.`
               {/* Document Official Footer */}
               <div className="pt-6 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-400">
                 <span>Verified Diagnostic Engine • FBISE Study Hub</span>
-                <span className="font-bold text-slate-700 dark:text-slate-300">Developed by Team Khan Hanan</span>
+                <span className="font-bold text-slate-700 dark:text-slate-300">Developed by Team HAT</span>
               </div>
             </div>
           </div>
