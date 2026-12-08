@@ -127,8 +127,9 @@ export default function AboutPage() {
                 AHK
               </div>
               <p className="text-sm font-extrabold text-white leading-tight">Abdul Hanan Khan</p>
-              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-400/15 text-emerald-300 text-[10px] font-bold uppercase tracking-wider border border-emerald-400/30">
-                Second Leader
+              <span className="inline-flex items-center space-x-1 px-2.5 py-0.5 rounded-full bg-emerald-400/15 text-emerald-300 text-[10px] font-bold uppercase tracking-wider border border-emerald-400/30">
+                <Users className="w-3 h-3" />
+                <span>Coordinator</span>
               </span>
             </div>
             <div className="rounded-2xl bg-white/5 border border-white/10 px-4 py-5 flex flex-col items-center space-y-2 backdrop-blur-sm">
